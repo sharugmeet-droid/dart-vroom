@@ -1,0 +1,11 @@
+name: vroom_companion
+description: A simple car buying/selling system in Dart using OOP.
+version: 1.0.0
+environment:
+  sdk: ">=2.19.0 <3.0.0"
+
+dependencies:
+  # No external dependencies required
+
+dev_dependencies:
+  lints: ^2.0.0
